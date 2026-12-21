@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-CUI Portal UI is a multi-module Maven project providing JSF (Jakarta Faces) based UI components for the CUIOSS Portal framework. It targets Java 21+ and Jakarta EE 10.
+CUI Portal UI is a multi-module Maven project providing JSF (Jakarta Faces) based UI components for the CUIOSS Portal framework. It targets Java 25+ and Jakarta EE 10.
 
 - **Group ID:** `de.cuioss.portal.ui`
 - **Parent POM:** `de.cuioss:cui-java-parent` (enforces checkstyle, code quality)
@@ -115,7 +115,7 @@ Custom resource handlers (`CacheableResource`, `NonCachableResource`, `CuiResour
 ## CI/CD
 
 - GitHub Actions workflows in `.github/workflows/`
-- Builds on Java 21 and 25
+- Builds on Java 25 and 27
 - SonarQube analysis on PRs
 - Snapshots deploy to OSS Sonatype
 - Releases publish to Maven Central via `release.yml`
