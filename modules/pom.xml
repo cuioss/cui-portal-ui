@@ -36,14 +36,21 @@
             <!-- Incoming-->
             <dependency>
                 <groupId>de.cuioss</groupId>
-                <artifactId>java-ee-10-bom</artifactId>
+                <artifactId>jakarta-ee-bom</artifactId>
                 <version>${version.cui.parent}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
             <dependency>
                 <groupId>de.cuioss</groupId>
-                <artifactId>java-ee-orthogonal</artifactId>
+                <artifactId>microprofile-bom</artifactId>
+                <version>${version.cui.parent}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>de.cuioss</groupId>
+                <artifactId>jakarta-ee-orthogonal</artifactId>
                 <version>${version.cui.parent}</version>
                 <type>pom</type>
                 <scope>import</scope>
@@ -87,7 +94,7 @@
         </dependency>
         <!-- The client half of the split Jakarta WebSocket API - it holds
              CloseReason, which OmniFaces' SocketSessionManager references.
-             Version and scope come from java-ee-10-bom, which manages both halves. -->
+             Version and scope come from jakarta-ee-bom, which manages both halves. -->
         <dependency>
             <groupId>jakarta.websocket</groupId>
             <artifactId>jakarta.websocket-client-api</artifactId>
