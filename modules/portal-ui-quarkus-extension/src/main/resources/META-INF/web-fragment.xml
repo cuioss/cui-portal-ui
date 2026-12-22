@@ -6,17 +6,6 @@
     <distributable />
     <name>PortalUIQuarkus</name>
 
-    <!-- Apply GZIP compression on responses whenever applicable -->
-    <!-- TODO: Remove when quarkus takes care-->
-    <filter>
-        <filter-name>GzipResponseFilter</filter-name>
-        <filter-class>org.omnifaces.filter.GzipResponseFilter</filter-class>
-    </filter>
-    <filter-mapping>
-        <filter-name>GzipResponseFilter</filter-name>
-        <servlet-name>FacesServlet</servlet-name>
-    </filter-mapping>
-
     <!-- Context parameters - MyFaces -->
     <context-param>
         <param-name>org.apache.myfaces.CACHE_EL_EXPRESSIONS</param-name>
