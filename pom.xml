@@ -33,6 +33,8 @@
     </issueManagement>
 
     <properties>
+        <!-- OpenSSF Scorecard finds the SonarCloud analysis only by this entry in the own pom -->
+        <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <version.cui.jsf.components>1.1.0-SNAPSHOT</version.cui.jsf.components>
         <version.cui.portal.core>1.4.0</version.cui.portal.core>
     </properties>
